@@ -1,0 +1,132 @@
+body {
+    background-color: #0c0c0c;
+    color: #00ff41;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow: hidden;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 2rem;
+    position: relative;
+    z-index: 2;
+    background-color: #0c0c0c;
+    border: 1px solid #00ff41;
+}
+
+.triangle-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.triangle-container div {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    border-left: 30vw solid transparent;
+    border-right: 30vw solid transparent;
+    border-bottom: 52vw solid #00ff41;
+}
+
+.triangle-container .triangle-2 {
+    border-left-width: 20vw;
+    border-right-width: 20vw;
+    border-bottom-width: 34.6vw;
+    border-bottom-color: #0c0c0c;
+}
+
+.triangle-container .triangle-3 {
+    border-left-width: 10vw;
+    border-right-width: 10vw;
+    border-bottom-width: 17.3vw;
+    border-bottom-color: #00ff41;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    border-bottom: 1px solid #00ff41;
+    padding-bottom: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing 3s steps(15, end), blink-caret .75s step-end infinite;
+    border-right: .15em solid #00ff41;
+}
+
+h2 {
+    color: #00ff41;
+    letter-spacing: 2px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+p[class^="line-"], li[class^="line-"] {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing-text 2s steps(40, end) forwards;
+}
+
+.line-1 { animation-delay: 3.5s; }
+.line-2 { animation-delay: 4.5s; }
+.line-3 { animation-delay: 5.0s; }
+.line-4 { animation-delay: 5.5s; }
+.line-5 { animation-delay: 6.0s; }
+.line-6 { animation-delay: 7.0s; }
+.line-7 { animation-delay: 8.0s; }
+.line-8 { animation-delay: 9.0s; }
+.line-9 { animation-delay: 10.0s; }
+
+a {
+    color: #00ff41;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    font-style: italic;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, to { border-right-color: transparent }
+    50% { border-right-color: #00ff41; }
+}
+
+@keyframes typing-text {
+    from { width: 0; }
+    to { width: 100%; }
+}
